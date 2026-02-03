@@ -1,0 +1,14 @@
+# --- System & Privacy ---
+.openclaw/
+node_modules/
+.DS_Store
+*.log
+.env
+
+# --- OpenClaw Noise ---
+HEARTBEAT.md
+canvas/
+USER.md
+
+# --- Optional: Ignore specific sessions if they get too large ---
+# memory/
